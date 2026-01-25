@@ -4,7 +4,7 @@
 </p>
 
 <h3 align="center">
-Engineer in the making · Competitive Programmer · Backend & Systems Enthusiast
+Engineer in the making
 </h3>
 
 ---
@@ -15,23 +15,9 @@ I’m **Omar**, a first-year engineering student at **UM6P – College of Comput
 I enjoy building efficient systems, solving algorithmic problems, and understanding how things work **under the hood**.
 
 - 🔭 Working on a **Reverse Proxy in Go**
-- 🧠 Actively practicing **Competitive Programming**
-- 🌱 Strengthening foundations in **Computer Science & Backend Systems**
+- 🌱 Strengthening foundations in **Computer Science & Mathematical tools**
 - 🎯 Looking for a **final-year internship**
 - 📫 **academicomar819@gmail.com**
-
----
-
-## 🧠 Competitive Programming
-
-- Strong interest in **Algorithms & Data Structures**
-- Regular problem solving and contest practice
-- Focus areas:
-  - Graphs, Dynamic Programming, Greedy
-  - Data Structures
-  - Optimization & Complexity
-
----
 
 ## 🛠️ Tech Stack
 
