@@ -1,8 +1,5 @@
 <!-- Hero Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=OMAR%20HAFIDI&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-</p>
-<p align="center">
   <img src="https://raw.githubusercontent.com/abhisheknaiidu/awesome-github-profile-readme/master/assets/lofi.gif" width="800" />
 </p>
 
